@@ -1,0 +1,15 @@
+cat > .gitignore << 'EOF'
+# Dépendances et fichiers générés
+node_modules/
+dist/
+coverage/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Journaux et système
+*.log
+.DS_Store
+EOF
